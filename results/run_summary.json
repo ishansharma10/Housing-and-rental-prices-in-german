@@ -1,0 +1,50 @@
+{
+  "n_train": 2584,
+  "n_test": 408,
+  "n_districts": 34,
+  "n_months": 138,
+  "best_model": {
+    "rent": "GradientBoosting",
+    "price": "Ridge"
+  },
+  "coverage": {
+    "rent": {
+      "quantile_gbm_coverage": 0.6176470588235294,
+      "quantile_gbm_width_pctpts": 6.348835857372699,
+      "cv_residual_coverage": 0.7450980392156863,
+      "cv_residual_width_pctpts": 7.528505431936798
+    },
+    "price": {
+      "quantile_gbm_coverage": 0.4485294117647059,
+      "quantile_gbm_width_pctpts": 5.153243624917565,
+      "cv_residual_coverage": 0.6544117647058824,
+      "cv_residual_width_pctpts": 14.028658347777995
+    }
+  },
+  "best_params": {
+    "rent|Ridge": {
+      "alpha": 1
+    },
+    "rent|RandomForest": {
+      "min_samples_leaf": 20,
+      "max_features": 0.33
+    },
+    "rent|GradientBoosting": {
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "max_iter": 150
+    },
+    "price|Ridge": {
+      "alpha": 10
+    },
+    "price|RandomForest": {
+      "min_samples_leaf": 20,
+      "max_features": 0.33
+    },
+    "price|GradientBoosting": {
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "max_iter": 350
+    }
+  }
+}

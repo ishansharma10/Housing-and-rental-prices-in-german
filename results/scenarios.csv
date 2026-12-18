@@ -1,0 +1,25 @@
+target,scenario,city,mean_growth_pct
+rent,Baseline,Berlin,7.789316442991172
+rent,Baseline,Munich,3.688917918619097
+rent,Baseline,Frankfurt,5.966075969668233
+rent,Mortgage rate +1pp,Berlin,7.888218678662834
+rent,Mortgage rate +1pp,Munich,3.7555373693632745
+rent,Mortgage rate +1pp,Frankfurt,6.074745629653866
+rent,Mortgage rate -1pp,Berlin,7.789316442991172
+rent,Mortgage rate -1pp,Munich,3.688917918619097
+rent,Mortgage rate -1pp,Frankfurt,5.966075969668233
+rent,Housing pipeline +50%,Berlin,7.223404573748211
+rent,Housing pipeline +50%,Munich,3.1881348575723742
+rent,Housing pipeline +50%,Frankfurt,5.6412040171293025
+price,Baseline,Berlin,8.793807346170354
+price,Baseline,Munich,8.510109079188231
+price,Baseline,Frankfurt,7.094017049012348
+price,Mortgage rate +1pp,Berlin,3.327152541608413
+price,Mortgage rate +1pp,Munich,3.9332267169940693
+price,Mortgage rate +1pp,Frankfurt,2.2636744490411624
+price,Mortgage rate -1pp,Berlin,8.781062844932613
+price,Mortgage rate -1pp,Munich,8.494194126810674
+price,Mortgage rate -1pp,Frankfurt,7.078954105531283
+price,Housing pipeline +50%,Berlin,9.16187997700363
+price,Housing pipeline +50%,Munich,8.287315543377055
+price,Housing pipeline +50%,Frankfurt,7.3939904106943235

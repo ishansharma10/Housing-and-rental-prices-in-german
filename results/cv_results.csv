@@ -1,0 +1,33 @@
+model,params,cv_mae,target
+Ridge,{'alpha': 0.1},0.0970169832341064,rent
+Ridge,{'alpha': 1},0.08248886085914758,rent
+Ridge,{'alpha': 10},0.08539474698123871,rent
+Ridge,{'alpha': 100},0.08508736052935166,rent
+RandomForest,"{'min_samples_leaf': 5, 'max_features': 0.33}",0.024201109173427163,rent
+RandomForest,"{'min_samples_leaf': 5, 'max_features': 0.6}",0.024741747958657193,rent
+RandomForest,"{'min_samples_leaf': 20, 'max_features': 0.33}",0.023709027546579133,rent
+RandomForest,"{'min_samples_leaf': 20, 'max_features': 0.6}",0.024026705674065455,rent
+GradientBoosting,"{'max_depth': 3, 'learning_rate': 0.03, 'max_iter': 150}",0.02487371371511758,rent
+GradientBoosting,"{'max_depth': 3, 'learning_rate': 0.03, 'max_iter': 350}",0.026175048663140205,rent
+GradientBoosting,"{'max_depth': 3, 'learning_rate': 0.08, 'max_iter': 150}",0.026326435498944756,rent
+GradientBoosting,"{'max_depth': 3, 'learning_rate': 0.08, 'max_iter': 350}",0.027167952382994468,rent
+GradientBoosting,"{'max_depth': 5, 'learning_rate': 0.03, 'max_iter': 150}",0.025372267468554654,rent
+GradientBoosting,"{'max_depth': 5, 'learning_rate': 0.03, 'max_iter': 350}",0.025984532370545852,rent
+GradientBoosting,"{'max_depth': 5, 'learning_rate': 0.08, 'max_iter': 150}",0.025949478654824883,rent
+GradientBoosting,"{'max_depth': 5, 'learning_rate': 0.08, 'max_iter': 350}",0.02626208166803753,rent
+Ridge,{'alpha': 0.1},0.12827219933583364,price
+Ridge,{'alpha': 1},0.10231284313043076,price
+Ridge,{'alpha': 10},0.08871750360964488,price
+Ridge,{'alpha': 100},0.09103090860636297,price
+RandomForest,"{'min_samples_leaf': 5, 'max_features': 0.33}",0.0675892040090663,price
+RandomForest,"{'min_samples_leaf': 5, 'max_features': 0.6}",0.06857417636779642,price
+RandomForest,"{'min_samples_leaf': 20, 'max_features': 0.33}",0.06742290365540078,price
+RandomForest,"{'min_samples_leaf': 20, 'max_features': 0.6}",0.0676279913434268,price
+GradientBoosting,"{'max_depth': 3, 'learning_rate': 0.03, 'max_iter': 150}",0.06677101531463432,price
+GradientBoosting,"{'max_depth': 3, 'learning_rate': 0.03, 'max_iter': 350}",0.0650357923398151,price
+GradientBoosting,"{'max_depth': 3, 'learning_rate': 0.08, 'max_iter': 150}",0.06609263210694306,price
+GradientBoosting,"{'max_depth': 3, 'learning_rate': 0.08, 'max_iter': 350}",0.06751073637227921,price
+GradientBoosting,"{'max_depth': 5, 'learning_rate': 0.03, 'max_iter': 150}",0.06942823138154673,price
+GradientBoosting,"{'max_depth': 5, 'learning_rate': 0.03, 'max_iter': 350}",0.06982325421638962,price
+GradientBoosting,"{'max_depth': 5, 'learning_rate': 0.08, 'max_iter': 150}",0.06827705534956098,price
+GradientBoosting,"{'max_depth': 5, 'learning_rate': 0.08, 'max_iter': 350}",0.06843834885516892,price
